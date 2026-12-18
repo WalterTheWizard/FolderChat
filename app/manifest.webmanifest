@@ -1,0 +1,6 @@
+{
+  "name":"FolderChat", "short_name":"FolderChat",
+  "start_url":"./", "scope":"./", "display":"standalone",
+  "theme_color":"#f2f7fc", "background_color":"#f2f7fc",
+  "icons":[{"src":"./icon.png","sizes":"any","type":"image/png"}]
+}
